@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>متجر مودرن - مشروع</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body dir="rtl" class="light">
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">Modern<span>Store</span></div>
+      <p class="tag">اكتشف تجربة تسوق ذكية بتصميم عصري ومميز</p>
+    </div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="ابحث عن منتج..." />
+      <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+      <button id="cartBtn" class="cart-btn" aria-label="Open cart">🛒 <span id="cartCount">0</span></button>
+    </div>
+    <button id="hamburger" class="hamburger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <div class="auth-buttons">
+      <button onclick="location.href='login.html'" class="btn primary">تسجيل الدخول</button>
+      <button onclick="location.href='signup.html'" class="btn primary">إنشاء حساب</button>
+    </div>
+  </header>
+<nav class="nav-bar">
+    <a href="home.html">Home</a>
+    <a href="index.html" class="active">Products</a>
+    <a href="offers.html">Offers</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <h1>مرحباً بك في متجر مودرن</h1>
+      <p>Discover the latest collection of iPhone devices</p>
+    </section>
+
+    <section class="products-section">
+      <div id="productsGrid" class="products-grid"></div>
+    </section>
+  </main>
+
+  <aside id="cartSidebar" class="cart-sidebar" aria-hidden="true">
+    <div class="cart-header">
+      <h3>سلتك</h3>
+      <button id="closeCart" aria-label="Close cart">✖</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="totals">
+        <span>المجموع:</span>
+        <strong id="cartTotal">0.00 $</strong>
+      </div>
+      <button id="checkoutBtn" class="btn primary">الدفع مباشر</button>
+    </div>
+  </aside>
+
+  <div id="productModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModal" class="modal-close" aria-label="Close modal">✖</button>
+      <div class="modal-body">
+        <img id="modalImg" src="assets/p1.svg" alt="product" />
+        <div>
+          <h2 id="modalTitle"></h2>
+          <p id="modalDesc"></p>
+          <p class="price" id="modalPrice"></p>
+          <div class="modal-actions">
+            <label>الكمية: <input id="modalQty" type="number" min="1" value="1" /></label>
+            <button id="modalAdd" class="btn primary">أضف إلى السلة</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+<footer class="site-footer animated-footer">
+  <div class="social-center">
+  <a href="https://www.instagram.com/modernstore" target="_blank" aria-label="Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://www.facebook.com/modernstore" target="_blank" aria-label="Facebook">
+    <i class="fab fa-facebook"></i>
+  </a>
+  <a href="https://twitter.com/modernstore" target="_blank" aria-label="Twitter">
+    <i class="fab fa-twitter"></i>
+  </a>
+</div>
+  <p class="footer-line">🚀 تم تطوير هذا المشروع كعرض لمهاراتي في بناء واجهات متجاوبة وعصرية.</p>
+  <p class="footer-line">🎨أتمنى لكم رحلة تسوق ممتعة</p>
+  <p class="footer-line">© 2025 All rights reserved | Modern Store</p>
+</footer>
+
+ 
+
+  <script src="script.js"></script>
+</body>
+</html>

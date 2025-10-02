@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Offers | Modern Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">Modern<span>Store</span></div>
+      <p class="tag">Exclusive iPhone Deals</p>
+    </div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="ابحث عن منتج..." />
+      <button id="cartBtn" class="cart-btn" aria-label="Open cart">🛒 <span id="cartCount">0</span></button>
+      <button onclick="location.href='index.html'" class="btn ghost">Back to Products</button>
+    </div>
+    <button id="hamburger" class="hamburger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </header>
+
+ <nav class="nav-bar">
+    <a href="home.html">Home</a>
+    <a href="index.html">Products</a>
+    <a href="offers.html" class="active">Offers</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+  </nav>
+
+
+  <main class="products-section">
+    <h2>Special Offers</h2>
+
+    <div class="offer-banner">
+      <h3>🎁 Free Gift Bundle</h3>
+      <p>Buy any iPhone worth $1000 or more and get:</p>
+      <ul>
+        <li>✔️ Free Earphones</li>
+        <li>✔️ Protective Case</li>
+        <li>✔️ Fast Charger</li>
+      </ul>
+      <p class="note">*Offer valid while supplies last</p>
+    </div>
+
+    <div class="products-grid">
+      <div class="card">
+        <img src="assets/images/HRXD2.jpg" alt="iPhone 15 Pro">
+        <h4>iPhone 15 Pro</h4>
+        <p>128GB - Titanium</p>
+        <div class="price">$1199</div>
+        <div class="actions">
+          <button class="btn primary add">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/images/MGKN4.png" alt="iPhone 14 Pro">
+        <h4>iPhone 14 Pro</h4>
+        <p>256GB - Deep Purple</p>
+        <div class="price">$1099</div>
+        <div class="actions">
+          <button class="btn primary add">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Add more products as needed -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-line">© 2025 All rights reserved | Modern Store</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

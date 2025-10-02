@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home | Modern Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">Modern<span>Store</span></div>
+      <p class="tag">Your Destination for iPhones</p>
+    </div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="ابحث عن منتج..." />
+      <button id="cartBtn" class="cart-btn" aria-label="Open cart">🛒 <span id="cartCount">0</span></button>
+      <button onclick="location.href='login.html'" class="btn ghost">Login</button>
+    </div>
+    <button id="hamburger" class="hamburger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </header>
+
+  <nav class="nav-bar">
+    <a href="home.html" class="active">Home</a>
+    <a href="index.html">Products</a>
+    <a href="offers.html">Offers</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+  </nav>
+
+  <main class="hero">
+    <h1>Welcome to Modern Store</h1>
+    <p>Discover the latest iPhones with unbeatable deals and fast delivery.</p>
+    <div class="auth-buttons">
+      <button onclick="location.href='index.html'" class="btn primary">Browse Products</button>
+      <button onclick="location.href='offers.html'" class="btn ghost">View Offers</button>
+    </div>
+  </main>
+
+  <section class="features">
+    <h2>Why Choose Modern?</h2>
+    <ul>
+      <li>✅ 100% Genuine iPhones</li>
+      <li>🚚 Fast & Secure Shipping</li>
+      <li>🎁 Exclusive Gift Bundles</li>
+      <li>💬 Friendly Customer Support</li>
+    </ul>
+  </section>
+
+  <footer class="site-footer">
+    <p class="footer-line">© 2025 All rights reserved | Modern Store</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
